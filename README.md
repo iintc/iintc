@@ -1,8 +1,4 @@
-## hello, 👋 
-### I'm known as Luke online
-
-<hr />
-
+## hi
 
 <h3>my tech stack</h3>
 
